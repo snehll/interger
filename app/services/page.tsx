@@ -9,35 +9,35 @@ import {
 } from "lucide-react";
 import AnimatedSection from "@/components/AnimatedSection";
 
-export const metadata = { title: "Services" };
+export const metadata = { title: "Our Licensed Business Activities" };
 
 const services = [
   {
     icon: Plane,
-    title: "Air Transportation",
-    desc: "Fast delivery for urgent needs",
+    title: "Coordination with Independent Air Freight Providers",
+    desc: "Arranged through independent licensed carriers",
   },
   {
     icon: Truck,
-    title: "Heavy Transportation",
-    desc: "Specialised industrial cargo",
+    title: "Coordination with Authorised Heavy Cargo Providers",
+    desc: "Performed by authorised heavy cargo providers",
   },
   {
     icon: Ship,
-    title: "Sea & Intermodal Freight",
-    desc: "Cost-effective long-distance solutions",
+    title: "Third-Party Sea and Intermodal Freight Coordination",
+    desc: "Arranged through independent freight providers",
   },
   {
     icon: PackageSearch,
-    title: "Turnkey Procurement",
-    desc: "We source, verify, and deliver",
+    title: "Supplier Sourcing and Commercial Brokerage",
+    desc: "Identifying suppliers and facilitating transactions",
   },
   {
     icon: FileCheck,
-    title: "Customs & Documentation",
-    desc: "Full compliance support",
+    title: "Coordination with Authorised Customs Brokers",
+    desc: "Customs clearance performed by authorised brokers",
   },
-  { icon: Globe, title: "Project Logistics", desc: "End-to-end coordination" },
+  { icon: Globe, title: "Third-Party Project Logistics Coordination", desc: "Coordination with independent logistics providers" },
 ];
 
 export default function ServicesPage() {
@@ -48,12 +48,26 @@ export default function ServicesPage() {
         <div className="absolute inset-0 bg-linear-to-br from-sky-600 via-sky-500 to-blue-600" />
         <div className="absolute inset-0 bg-black/40" />
         <div className="relative container mx-auto px-6 text-center z-10">
-          <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 drop-shadow-2xl">
-            Our Services
+          <h1 className="text-4xl md:text-6xl font-bold text-white mb-10 drop-shadow-2xl">
+            Our Licensed Business Activities
           </h1>
-          <p className="text-xl md:text-2xl text-white/95 max-w-4xl mx-auto drop-shadow-lg">
-            Full suite of logistics options designed for international trade
-          </p>
+          <div className="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto text-left">
+            <div className="rounded-2xl bg-white/10 backdrop-blur border border-white/20 p-6 text-white/95 drop-shadow-lg">
+              <p className="text-xl font-semibold mb-2">
+                Heavy Equipment &amp; Machinery Spare Parts Trading
+              </p>
+              <p className="text-lg">
+                Supply of eligible spare parts and components.
+              </p>
+            </div>
+            <div className="rounded-2xl bg-white/10 backdrop-blur border border-white/20 p-6 text-white/95 drop-shadow-lg">
+              <p className="text-xl font-semibold mb-2">Commercial Brokerage</p>
+              <p className="text-lg">
+                Facilitation of commercial transactions between buyers and
+                suppliers within the scope of our licence.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -80,6 +94,13 @@ export default function ServicesPage() {
               </AnimatedSection>
             ))}
           </div>
+          <p className="mt-16 text-lg text-slate-600 text-center max-w-4xl mx-auto leading-relaxed">
+            Where relevant to a licensed transaction, we may coordinate with
+            independent and appropriately authorised providers. Transportation,
+            customs clearance, storage, installation and maintenance are
+            performed by the respective providers, subject to applicable law and
+            agreed contractual terms.
+          </p>
         </div>
       </section>
     </>

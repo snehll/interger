@@ -12,34 +12,34 @@ import AnimatedSection from "./AnimatedSection";
 
 const services = [
   {
-    icon: Plane,
-    title: "Air Transportation",
-    desc: "Fast global air freight for urgent spare parts delivery",
-  },
-  {
-    icon: Truck,
-    title: "Heavy Transportation",
-    desc: "Oversized and heavy industrial equipment logistics",
-  },
-  {
-    icon: Ship,
-    title: "Road & Intermodal Transport",
-    desc: "Efficient road, rail, and combined transport solutions",
+    icon: Package,
+    title: "Spare Parts Trading",
+    desc: "Supply of eligible heavy equipment and machinery spare parts and components",
   },
   {
     icon: Globe,
-    title: "Door-to-Door Air Cargo",
-    desc: "Complete pickup-to-delivery service worldwide",
+    title: "Commercial Brokerage",
+    desc: "Facilitating transactions between independent buyers and suppliers",
   },
   {
-    icon: Package,
-    title: "Project Transportation",
-    desc: "Complex, multi-stage logistics for large projects",
+    icon: Plane,
+    title: "Air Freight Coordination",
+    desc: "Arranged through independent licensed air freight providers",
+  },
+  {
+    icon: Truck,
+    title: "Heavy Cargo Coordination",
+    desc: "Performed by authorised heavy cargo providers",
+  },
+  {
+    icon: Ship,
+    title: "Sea & Intermodal Coordination",
+    desc: "Arranged through independent freight providers",
   },
   {
     icon: Warehouse,
-    title: "Full Turnkey Logistics",
-    desc: "Procurement, storage, customs clearance, and final delivery",
+    title: "Customs & Storage Coordination",
+    desc: "Customs clearance and storage performed by authorised third parties",
   },
 ];
 
@@ -49,15 +49,13 @@ export default function ServicesGrid() {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Comprehensive Logistics & Supply Services
+            Spare Parts Trading &amp; Commercial Brokerage
           </h2>
           <p className="text-xl text-muted-foreground max-w-4xl mx-auto">
-            Every service is built around{" "}
-            <strong>
-              precision, documentation accuracy, and reliable timing
-            </strong>
-            . From single spare part to full turbine overhaul — we handle it
-            all.
+            Where relevant to a licensed transaction, we coordinate with
+            independent and appropriately authorised providers. Transportation,
+            customs clearance and storage are performed by the respective
+            providers.
           </p>
         </div>
 

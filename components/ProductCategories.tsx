@@ -2,7 +2,7 @@
 "use client";
 import { Card } from "@/components/ui/card";
 import AnimatedSection from "./AnimatedSection";
-import { categories } from "@/constant";
+import { sparePartsCategories } from "@/constant";
 
 export default function ProductCategories() {
   return (
@@ -10,15 +10,16 @@ export default function ProductCategories() {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Spare Parts for All Major Equipment
+            Spare Parts for Heavy Equipment &amp; Industrial Machinery
           </h2>
           <p className="text-xl text-muted-foreground">
-            OEM & high-quality aftermarket — always available
+            Availability and applicable regulatory requirements are confirmed
+            individually.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {categories.map((cat, i) => (
+          {sparePartsCategories.map((cat, i) => (
             <AnimatedSection key={i}>
               <Card className="group relative overflow-hidden rounded-2xl h-96 cursor-pointer border-0 shadow-lg hover:shadow-2xl transition-all duration-500">
                 {/* Background Image or Gradient */}

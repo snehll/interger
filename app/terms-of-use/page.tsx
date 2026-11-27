@@ -9,20 +9,16 @@ export default function TermsOfUse() {
         <p className="text-muted-foreground mb-8">
           <strong>Integer WW FZ-LLC</strong>
           <br />
-          Last updated: 23.03.2026
+          Last updated: 27.11.2026
         </p>
 
         <div className="prose prose-lg dark:prose-invert space-y-8 text-muted-foreground">
           <h2>1. Introduction</h2>
           <p>
-            These Terms of Use (“Terms”) govern your access to and use of the
-            website located at{" "}
-            <a href="https://integer.ae/" className="text-sky-600 underline">
-              https://integer.ae/
-            </a>{" "}
-            (“Website”), operated by Aegis Overseas FZ-LLC, a company
-            incorporated in the Ras Al Khaimah Free Zone, United Arab Emirates
-            (“Company”, “we”, “us”, or “our”).
+            These Terms govern access to and use of this website, operated by
+            Integer WW FZ-LLC, a free zone limited liability company licensed by
+            Ras Al Khaimah Economic Zone Authority (RAKEZ) under Commercial
+            Licence No. 5031049.
           </p>
           <p>
             By accessing or using this Website, you agree to be bound by these
@@ -46,20 +42,12 @@ export default function TermsOfUse() {
           </p>
 
           <h2>3. Scope of Services</h2>
-          <p>The Company operates as:</p>
-          <ul>
-            <li>Supplier (under direct contracts); and/or</li>
-            <li> Broker/intermediary, facilitating transactions between third-party buyers and sellers</li>
-          </ul>
-          <p>When acting as a broker:</p>
-          <ul>
-            <li>The Company does not take ownership of goods</li>
-            <li>The Company does not act as manufacturer or end supplier</li>
-            <li>The Company earns commission-based compensation</li>
-          </ul>
           <p>
-            All specific rights and obligations are governed exclusively by
-            separate written agreements.
+            The Company acts as a supplier of spare parts within its licensed
+            trading activity or as a commercial broker facilitating transactions
+            between independent buyers and sellers. When acting as a broker, the
+            Company does not take title to the goods and receives remuneration
+            as agreed in writing.
           </p>
 
           <h2>4. No Reliance on Website Content</h2>
@@ -128,7 +116,7 @@ export default function TermsOfUse() {
             <li>Is not responsible for third-party performance</li>
             <li>Does not guarantee third-party products or services</li>
             <li>
-              Acts only within the role defined in the конкрет transaction
+              Acts only within the role defined in the specific transaction
               (supplier or broker)
             </li>
           </ul>
@@ -150,6 +138,12 @@ export default function TermsOfUse() {
             <li>Third-party carrier actions</li>
           </ul>
           <p>Binding obligations arise only under specific agreements.</p>
+          <p>
+            The Company acts within the role defined in the specific
+            transaction. Independent authorised service providers perform
+            specialised services where applicable. Nothing in these Terms
+            excludes liability that cannot lawfully be excluded.
+          </p>
 
           <h2>10. Limitation of Liability</h2>
           <p>To the maximum extent permitted by UAE law:</p>

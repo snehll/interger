@@ -41,18 +41,11 @@ export default function Hero() {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}>
-          <h1 className="text-5xl md:text-7xl font-light text-white mb-8 leading-tight drop-shadow-2xl">
-            United Arab Emirates’s position in
+          <h1 className="text-4xl md:text-6xl font-bold text-white mb-8 leading-tight drop-shadow-2xl">
+            Industrial Spare Parts Trading
             <br />
-            <span className="font-bold text-sky-900 drop-shadow-2xl">
-          the middle east
-            </span>
-            <br />
-            allows us to support international trade
-            <br />
-            with{" "}
-            <span className="font-bold text-white drop-shadow-2xl">
-              speed and technological precision.
+            <span className="text-sky-900 drop-shadow-2xl">
+              &amp; Commercial Brokerage
             </span>
           </h1>
 
@@ -61,8 +54,9 @@ export default function Hero() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.4 }}
             className="text-xl md:text-2xl text-white/90 mb-12 max-w-5xl mx-auto font-light leading-relaxed drop-shadow-lg">
-            From here we connect suppliers with clients across the middle east and
-            beyond.
+            Integer WW FZ-LLC is a UAE-based company engaged in heavy equipment
+            and machinery spare parts trading and commercial brokerage within
+            the scope of its RAKEZ commercial license.
           </motion.p>
 
           <motion.div

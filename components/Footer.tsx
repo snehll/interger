@@ -1,5 +1,6 @@
 // src/components/Footer.tsx
 import Link from "next/link";
+import CompanyDetails from "./CompanyDetails";
 
 export default function Footer() {
   return (
@@ -8,15 +9,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
           <div>
             <h3 className="text-2xl font-bold text-sky-700 mb-4">INTEGER</h3>
-            <p className="text-slate-700 text-sm leading-relaxed">
-              INTEGER WW FZ-LLC
-              <br />
-              Compass building - Al Hulaila VUNE0431
-              <br />
-              AL Hulaila Industrial Zone-FZ
-              <br />
-              Ras Al Khaimah, United Arab Emirates
-            </p>
+            <CompanyDetails className="text-slate-700 text-sm" />
           </div>
 
           <div>

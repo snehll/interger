@@ -1,5 +1,6 @@
 // src/app/contact/page.tsx
 import ContactForm from "@/components/ContactForm";
+import CompanyDetails from "@/components/CompanyDetails";
 
 export const metadata = { title: "Contact Us" };
 
@@ -15,10 +16,8 @@ export default function ContactPage() {
             Let’s Work Together
           </h1>
           <p className="text-xl md:text-2xl text-white/95 max-w-3xl mx-auto drop-shadow-lg">
-            Tell us what you need — spare part, full project, or logistics
-            support.
-            <br />
-            We reply within 4 hours.
+            Tell us about your spare parts or commercial brokerage enquiry. We
+            aim to respond during business hours.
           </p>
         </div>
       </section>
@@ -35,24 +34,16 @@ export default function ContactPage() {
             <div className="space-y-8">
               <div>
                 <h3 className="text-2xl font-semibold text-sky-700 mb-4">
-                  INTEGER WW FZ-LLC
+                  Company Details
                 </h3>
-                <p className="text-slate-700 leading-relaxed">
-                  Compass building - Al Hulaila VUNE0431
-                  <br />
-                  AL Hulaila Industrial Zone-FZ
-                  <br />
-                  Ras Al Khaimah, United Arab Emirates
-                  <br />
-                  Email: mail@integer.ae
-                </p>
+                <CompanyDetails className="text-slate-700" />
               </div>
               <div>
                 <h3 className="text-2xl font-semibold text-sky-700 mb-4">
                   Response Time
                 </h3>
                 <p className="text-xl text-slate-700">
-                  Usually within 4 hours (Mon–Fri)
+                  We aim to respond during business hours.
                 </p>
               </div>
             </div>

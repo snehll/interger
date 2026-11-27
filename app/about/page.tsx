@@ -26,12 +26,9 @@ export default function AboutPage() {
             About Us
           </h1>
           <p className="text-xl md:text-2xl text-white/95 max-w-4xl mx-auto font-light leading-relaxed drop-shadow-lg">
-            Based in United Arab Emirate, our company combines digital expertise with
-            industrial trade experience. We help businesses source and deliver
-            equipment across Asia and Europe, providing reliable,
-            well-documented, and transparent trade operations. With a focus on
-            compliance and efficiency, we make cross-border transactions simple
-            and secure.
+            We support industrial customers through spare parts trading and
+            commercial brokerage. Where relevant to an agreed transaction, we
+            coordinate with independent authorised service providers.
           </p>
         </div>
       </section>
@@ -51,24 +48,19 @@ export default function AboutPage() {
                   delivery is on time, every document correct, and every client
                   informed.
                 </p>
-                <p className="text-slate-900 font-medium text-lg">
-                  From single spare part orders to complete turbine overhauls —
-                  we handle complexity so you don’t have to.
-                </p>
               </div>
 
               {/* Stats – blue numbers */}
-              <div className="grid grid-cols-3 gap-8 mt-12">
+              <div className="grid sm:grid-cols-3 gap-6 mt-12">
                 {[
-                  { label: "Years Active", value: "15+" },
-                  { label: "Countries Served", value: "40+" },
-                  { label: "Partners", value: "200+" },
+                  "Over 15 years of combined industry experience",
+                  "Industry experience and commercial expertise",
+                  "Commitment to responsible trade and regulatory compliance",
                 ].map((stat) => (
-                  <div key={stat.label} className="text-center">
-                    <div className="text-5xl font-bold text-blue-600">
-                      {stat.value}
-                    </div>
-                    <div className="text-slate-600 mt-2">{stat.label}</div>
+                  <div
+                    key={stat}
+                    className="text-center rounded-2xl border border-blue-100 bg-blue-50/50 p-5 text-lg font-semibold text-blue-700 leading-snug">
+                    {stat}
                   </div>
                 ))}
               </div>

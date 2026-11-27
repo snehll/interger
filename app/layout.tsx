@@ -9,16 +9,17 @@ import Footer from "@/components/Footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://integer.ae"),
   title: {
     default: "INTEGER | UAE Industrial Trade",
     template: "%s | INTEGER",
   },
   description:
-    "UAE’s digital gateway for industrial trade — fast, transparent, and technologically precise.",
+    "Integer WW FZ-LLC — heavy equipment and machinery spare parts trading and commercial brokerage, licensed by RAKEZ, Ras Al Khaimah, UAE.",
   openGraph: {
     title: "INTEGER WW FZ-LLC",
     description:
-      "UAE’s position in Northern Europe allows us to support international trade with speed and technological precision.",
+      "Heavy equipment and machinery spare parts trading and commercial brokerage within the scope of our RAKEZ commercial licence.",
     url: "https://integer.ae",
     siteName: "INTEGER",
     images: ["/og-integer.jpg"],
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0ea5e9", // Sky blue — Nordic tech feel
+  themeColor: "#0ea5e9", // Sky blue
 };
 
 export default function RootLayout({

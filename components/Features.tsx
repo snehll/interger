@@ -4,23 +4,23 @@ import { Truck, Wrench, Globe, ShieldCheck } from "lucide-react";
 const features = [
   {
     icon: Globe,
-    title: "Worldwide Delivery",
-    desc: "Fast shipping to any country",
+    title: "International Enquiries",
+    desc: "We handle enquiries from international customers, subject to applicable trade restrictions and export controls.",
   },
   {
     icon: Truck,
-    title: "Turnkey Procurement",
-    desc: "We source, deliver, and install",
+    title: "Delivery & Logistics",
+    desc: "International delivery is subject to applicable trade restrictions, export controls, required authorisations and confirmed shipping arrangements. Where applicable, logistics and installation are performed by appropriately authorized independent providers.",
   },
   {
     icon: Wrench,
     title: "OEM & Aftermarket",
-    desc: "Original and high-quality alternatives",
+    desc: "OEM and aftermarket parts offered where available and permitted.",
   },
   {
     icon: ShieldCheck,
-    title: "Quality Guaranteed",
-    desc: "All parts tested and certified",
+    title: "Availability & Documentation",
+    desc: "Availability, lead times and product documentation are confirmed for each order. OEM and aftermarket options may be offered where available and permitted.",
   },
 ];
 
