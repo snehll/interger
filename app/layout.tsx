@@ -11,7 +11,7 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   metadataBase: new URL("https://integer.ae"),
   title: {
-    default: "INTEGER | UAE Industrial Trade",
+    default: "Industrial Spare Parts & Commercial Brokerage | INTEGER UAE",
     template: "%s | INTEGER",
   },
   description:
@@ -22,8 +22,12 @@ export const metadata: Metadata = {
       "Heavy equipment and machinery spare parts trading and commercial brokerage within the scope of our RAKEZ commercial licence.",
     url: "https://integer.ae",
     siteName: "INTEGER",
-    images: ["/og-integer.jpg"],
+    images: ["https://integer.ae/og-integer.jpg"],
     emails: ["mail@integer.ae"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["https://integer.ae/og-integer.jpg"],
   },
 };
 

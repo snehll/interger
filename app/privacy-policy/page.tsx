@@ -7,7 +7,7 @@ export default function PrivacyPolicy() {
       <div className="container mx-auto px-6 max-w-4xl">
         <h1 className="text-5xl font-bold mb-8">Privacy Policy</h1>
         <p className="text-muted-foreground mb-8">
-          Last Updated: December 16, 2025
+          Last Updated: December 9, 2026
         </p>
 
         <div className="prose prose-lg dark:prose-invert space-y-8 text-muted-foreground">
@@ -28,9 +28,11 @@ export default function PrivacyPolicy() {
           <p>We may collect and process the following information:</p>
           <ul>
             <li>
-              <strong>Personal information you provide directly:</strong> when
-              you fill out a contact or callback form, including your name and
-              phone number.
+              When you submit an enquiry, we collect your name, email address,
+              message and any optional information you provide, such as your
+              phone number and selected service. We use this information to
+              respond to your enquiry and for other lawful purposes described in
+              this Policy.
             </li>
             <li>
               <strong>Automatically collected information:</strong> such as your

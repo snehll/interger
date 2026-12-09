@@ -6,11 +6,12 @@ import {
   Truck,
   Users,
   Clock,
-  ShieldCheck,
 } from "lucide-react";
 import AnimatedSection from "@/components/AnimatedSection";
 
-export const metadata = { title: "About Us" };
+export const metadata = {
+  title: { absolute: "About Integer WW FZ-LLC | RAKEZ Licensed Company" },
+};
 
 export default function AboutPage() {
   return (
@@ -72,7 +73,6 @@ export default function AboutPage() {
                 { icon: Globe, title: "Europe & Asia Focus" },
                 { icon: Truck, title: "Full Logistics Chain" },
                 { icon: Users, title: "Personal Project Manager" },
-                { icon: ShieldCheck, title: "100% Compliance" },
               ].map((item, i) => (
                 <AnimatedSection key={i}>
                   <Card className="p-8 text-center hover:scale-105 transition-transform duration-300 border border-blue-100 hover:border-blue-300 hover:shadow-xl">

@@ -63,6 +63,13 @@ export default function Footer() {
                   Terms of Use
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/trade-compliance"
+                  className="text-slate-700 hover:text-sky-600">
+                  Trade Compliance &amp; Export Controls
+                </Link>
+              </li>
             </ul>
           </div>
 
